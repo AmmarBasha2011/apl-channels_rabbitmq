@@ -1,0 +1,20 @@
+{
+  "name": "channels_rabbitmq",
+  "package": "channels-rabbitmq",
+  "version": "1.0.0",
+  "title": "مكتبة channels_rabbitmq — مكتبة channels_rabbitmq للغة APL للغة APL",
+  "description": "مكتبة channels_rabbitmq للغة APL. كلمات عربية للغة APL تلف حزمة channels_rabbitmq.",
+  "entry": "channels_rabbitmq_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "channels-rabbitmq"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "channels_rabbitmq"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-channels_rabbitmq"
+}
